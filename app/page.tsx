@@ -504,7 +504,7 @@ export default function Home() {
       <div className="min-h-screen bg-slate-50 flex items-center justify-center px-4">
         <div className="w-full max-w-md bg-white rounded-2xl shadow-sm border border-slate-200/90 p-8 space-y-6">
           <div className="text-center space-y-2">
-            <div className="w-12 h-12 mx-auto rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-600">
+            <div className="w-12 h-12 mx-auto rounded-xl bg-purple-50 border border-purple-100 flex items-center justify-center text-purple-600">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6">
                 <path d="M11.7 2.805a.75.75 0 0 1 .6 0A60.65 60.65 0 0 1 22.83 8.72a.75.75 0 0 1-.231 1.337 49.948 49.948 0 0 0-9.902 3.912l-.003.002c-.114.06-.227.119-.34.18a.75.75 0 0 1-.707 0A50.88 50.88 0 0 0 7.5 12.173v-.224c0-.131.067-.248.172-.311a54.615 54.615 0 0 1 4.653-2.52.75.75 0 0 0-.65-1.352 56.123 56.123 0 0 0-4.78 2.589 1.858 1.858 0 0 0-.859 1.228 49.803 49.803 0 0 0-4.634-1.527.75.75 0 0 1-.231-1.337A60.653 60.653 0 0 1 11.7 2.805Z" />
                 <path d="M13.06 15.473a48.45 48.45 0 0 1 7.666-3.282c.134 1.414.22 2.843.255 4.284a.75.75 0 0 1-.46.711 47.87 47.87 0 0 0-8.105 4.342.75.75 0 0 1-.832 0 47.87 47.87 0 0 0-8.104-4.342.75.75 0 0 1-.461-.71c.035-1.442.121-2.87.255-4.286.921.304 1.83.634 2.726.99v1.27a1.5 1.5 0 0 0-.14 2.508c-.09.38-.222.753-.397 1.11.452.213.901.434 1.346.66a6.727 6.727 0 0 0 .551-1.608 1.5 1.5 0 0 0 .14-2.67v-.645a48.549 48.549 0 0 1 3.44 1.667 2.25 2.25 0 0 0 2.12 0Z" />
@@ -540,7 +540,7 @@ export default function Home() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="name@example.com"
-                className="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500"
+                className="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500"
               />
             </div>
             <div>
@@ -554,13 +554,13 @@ export default function Home() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="อย่างน้อย 6 ตัวอักษร"
-                className="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500"
+                className="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500"
               />
             </div>
             <button
               type="submit"
               disabled={authSubmitting}
-              className="w-full py-2.5 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-xl shadow-xs transition disabled:opacity-50 cursor-pointer"
+              className="w-full py-2.5 text-sm font-semibold text-white bg-purple-600 hover:bg-purple-700 rounded-xl shadow-xs transition disabled:opacity-50 cursor-pointer"
             >
               {authSubmitting
                 ? 'กำลังดำเนินการ...'
@@ -579,7 +579,7 @@ export default function Home() {
                 setAuthError(null);
                 setAuthMessage(null);
               }}
-              className="text-indigo-600 font-semibold hover:underline cursor-pointer"
+              className="text-purple-600 font-semibold hover:underline cursor-pointer"
             >
               {isSignUp ? 'เข้าสู่ระบบ' : 'สมัครสมาชิก'}
             </button>
@@ -595,7 +595,7 @@ export default function Home() {
       <header className="bg-white border-b border-slate-200/80">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div className="flex items-center gap-3.5">
-            <div className="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-600">
+            <div className="w-10 h-10 rounded-xl bg-purple-50 border border-purple-100 flex items-center justify-center text-purple-600">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
                 <path d="M11.7 2.805a.75.75 0 0 1 .6 0A60.65 60.65 0 0 1 22.83 8.72a.75.75 0 0 1-.231 1.337 49.948 49.948 0 0 0-9.902 3.912l-.003.002c-.114.06-.227.119-.34.18a.75.75 0 0 1-.707 0A50.88 50.88 0 0 0 7.5 12.173v-.224c0-.131.067-.248.172-.311a54.615 54.615 0 0 1 4.653-2.52.75.75 0 0 0-.65-1.352 56.123 56.123 0 0 0-4.78 2.589 1.858 1.858 0 0 0-.859 1.228 49.803 49.803 0 0 0-4.634-1.527.75.75 0 0 1-.231-1.337A60.653 60.653 0 0 1 11.7 2.805Z" />
                 <path d="M13.06 15.473a48.45 48.45 0 0 1 7.666-3.282c.134 1.414.22 2.843.255 4.284a.75.75 0 0 1-.46.711 47.87 47.87 0 0 0-8.105 4.342.75.75 0 0 1-.832 0 47.87 47.87 0 0 0-8.104-4.342.75.75 0 0 1-.461-.71c.035-1.442.121-2.87.255-4.286.921.304 1.83.634 2.726.99v1.27a1.5 1.5 0 0 0-.14 2.508c-.09.38-.222.753-.397 1.11.452.213.901.434 1.346.66a6.727 6.727 0 0 0 .551-1.608 1.5 1.5 0 0 0 .14-2.67v-.645a48.549 48.549 0 0 1 3.44 1.667 2.25 2.25 0 0 0 2.12 0Z" />
@@ -606,8 +606,8 @@ export default function Home() {
                 ระบบจัดการข้อมูลนักศึกษา
               </h1>
               <p className="text-xs text-slate-500 mt-0.5">
-                ฐานข้อมูล: <span className="text-indigo-600 font-medium">Anuntida</span> | ตาราง:{' '}
-                <span className="text-indigo-600 font-medium">public.student</span>
+                ฐานข้อมูล: <span className="text-purple-600 font-medium">Anuntida</span> | ตาราง:{' '}
+                <span className="text-purple-600 font-medium">public.student</span>
               </p>
             </div>
           </div>
@@ -628,7 +628,7 @@ export default function Home() {
             </button>
             <button
               onClick={openAddModal}
-              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg shadow-xs transition cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold bg-purple-600 hover:bg-purple-700 text-white rounded-lg shadow-xs transition cursor-pointer"
             >
               + เพิ่มนักศึกษาใหม่
             </button>
@@ -664,13 +664,13 @@ export default function Home() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="ค้นหาตามรหัส, ชื่อ หรือเบอร์โทร..."
-              className="w-full pl-9 pr-4 py-2 text-sm bg-white border border-slate-200 rounded-xl text-slate-800 placeholder:text-slate-400 shadow-2xs focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition"
+              className="w-full pl-9 pr-4 py-2 text-sm bg-white border border-slate-200 rounded-xl text-slate-800 placeholder:text-slate-400 shadow-2xs focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500 transition"
             />
           </div>
 
           <div className="flex items-center gap-2 text-xs text-slate-500">
             <span>ทั้งหมด:</span>
-            <span className="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-600 font-semibold border border-indigo-100">
+            <span className="px-2.5 py-1 rounded-full bg-purple-50 text-purple-600 font-semibold border border-purple-100">
               {filteredStudents.length} คน
             </span>
           </div>
@@ -713,12 +713,12 @@ export default function Home() {
                             className="w-9 h-9 object-cover rounded-full border border-slate-200"
                           />
                         ) : (
-                          <div className="w-9 h-9 rounded-full bg-indigo-50 border border-indigo-100 flex items-center justify-center text-xs font-semibold text-indigo-600">
+                          <div className="w-9 h-9 rounded-full bg-purple-50 border border-purple-100 flex items-center justify-center text-xs font-semibold text-purple-600">
                             {s.sname.charAt(0)}
                           </div>
                         )}
                       </td>
-                      <td className="py-3.5 px-5 font-medium text-indigo-600">
+                      <td className="py-3.5 px-5 font-medium text-purple-600">
                         {s.sid}
                       </td>
                       <td className="py-3.5 px-5 font-medium text-slate-800">
@@ -730,7 +730,7 @@ export default function Home() {
                       <td className="py-3.5 px-5 text-right space-x-2 whitespace-nowrap">
                         <button
                           onClick={() => openEditModal(s)}
-                          className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium bg-indigo-50 text-indigo-600 hover:bg-indigo-100 rounded-md transition cursor-pointer"
+                          className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium bg-purple-50 text-purple-600 hover:bg-purple-100 rounded-md transition cursor-pointer"
                         >
                           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="w-3.5 h-3.5">
                             <path d="m5.433 13.917 1.262-3.155A4 4 0 0 1 7.58 9.42l6.92-6.918a2.121 2.121 0 0 1 3 3l-6.92 6.918c-.383.383-.84.685-1.343.886l-3.154 1.262a.5.5 0 0 1-.65-.65Z" />
@@ -804,7 +804,7 @@ export default function Home() {
                   value={sidInput}
                   onChange={(e) => setSidInput(e.target.value.replace(/\D/g, ''))}
                   placeholder="เช่น 6931901001"
-                  className="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 disabled:bg-slate-100 disabled:text-slate-500"
+                  className="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500 disabled:bg-slate-100 disabled:text-slate-500"
                 />
               </div>
 
@@ -818,7 +818,7 @@ export default function Home() {
                   value={sname}
                   onChange={(e) => setSname(e.target.value)}
                   placeholder="เช่น นายสมชาย ใจดี"
-                  className="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500"
+                  className="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500"
                 />
               </div>
 
@@ -832,7 +832,7 @@ export default function Home() {
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="เช่น 0812345678"
-                  className="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500"
+                  className="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-500/20 focus:border-purple-500"
                 />
               </div>
 
@@ -858,10 +858,10 @@ export default function Home() {
                       accept="image/*"
                       onChange={handleImageChange}
                       disabled={compressing}
-                      className="w-full text-xs text-slate-600 file:mr-2 file:py-1 file:px-2.5 file:rounded-md file:border-0 file:text-xs file:font-medium file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100 cursor-pointer"
+                      className="w-full text-xs text-slate-600 file:mr-2 file:py-1 file:px-2.5 file:rounded-md file:border-0 file:text-xs file:font-medium file:bg-purple-50 file:text-purple-700 hover:file:bg-purple-100 cursor-pointer"
                     />
                     {compressing && (
-                      <p className="text-[11px] text-indigo-600 mt-1">กำลังบีบอัดรูปภาพ...</p>
+                      <p className="text-[11px] text-purple-600 mt-1">กำลังบีบอัดรูปภาพ...</p>
                     )}
                   </div>
                   {imageUrl && (
@@ -890,7 +890,7 @@ export default function Home() {
                 <button
                   type="submit"
                   disabled={submitting || compressing}
-                  className="px-4 py-2 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg shadow-xs transition disabled:opacity-50 cursor-pointer"
+                  className="px-4 py-2 text-xs font-semibold text-white bg-purple-600 hover:bg-purple-700 rounded-lg shadow-xs transition disabled:opacity-50 cursor-pointer"
                 >
                   {submitting ? 'กำลังบันทึก...' : editingId !== null ? 'บันทึกการแก้ไข' : 'เพิ่มนักศึกษา'}
                 </button>
