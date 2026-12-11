@@ -132,11 +132,24 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
-    if (session) {
-      fetchStudents();
-    } else {
-      setStudents([]);
-    }
+    if (!session) return;
+    let active = true;
+    supabase
+      .from('student')
+      .select('*')
+      .order('sid', { ascending: true })
+      .then(({ data, error }) => {
+        if (!active) return;
+        if (error) {
+          setError(error.message);
+        } else {
+          setStudents(data || []);
+        }
+        setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
   }, [session]);
 
   const handleAuthSubmit = async (e: React.FormEvent) => {
